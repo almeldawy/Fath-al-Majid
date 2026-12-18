@@ -1,0 +1,54 @@
+{
+  "id": "./",
+  "name": "Fath al-Majîd — Commentaire du Livre du Tawhîd",
+  "short_name": "Fath al-Majîd",
+  "description": "Traduction française de Fath al-Majîd, commentaire du Livre du Tawhîd, lisible hors connexion.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f1e6",
+  "theme_color": "#5a2a1e",
+  "categories": [
+    "books",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Introduction",
+      "url": "./introduction-auteur.html"
+    },
+    {
+      "name": "Le Livre du Tawhîd",
+      "url": "./chapitre-01.html"
+    }
+  ]
+}
