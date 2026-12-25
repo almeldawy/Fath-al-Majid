@@ -95,3 +95,4 @@ article p,.tr{text-wrap:pretty}
 .soon{margin:16px 12px 6px;font-size:.78em;letter-spacing:.06em;color:#e3c36c}
 .nx{display:flex;gap:10px;padding:7px 12px;font-size:.88em;opacity:.55;line-height:1.35}
 .nx .no{min-width:1.6em;text-align:center}
+.labs{display:inline-block;margin:.2em 0 .5em;padding:0 12px;border:1px solid var(--green);border-radius:20px;color:var(--green);font-size:.72em;font-weight:700;letter-spacing:.03em;line-height:1.7}
